@@ -1,0 +1,7 @@
+export * from './Avatar'
+export * from './AvatarDemo'
+export * from './AvatarRenderer'
+export * from './AvatarSelector'
+export * from './AvatarUsage'
+export { default as AvatarIntegrationDemo } from './AvatarIntegrationDemo'
+export { default as AvatarCustomizationDemo } from './AvatarCustomizationDemo'

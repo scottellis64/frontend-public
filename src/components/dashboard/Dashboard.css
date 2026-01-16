@@ -1,0 +1,154 @@
+/* Custom styles for Dashboard account popover and dialog */
+
+/* Override default user display in account popover and dialog */
+[data-testid="user-menu"],
+[data-testid="account-menu"],
+[role="menu"],
+[data-testid="user-avatar"],
+[data-testid="user-info"] {
+  /* Ensure user-friendly information is displayed */
+}
+
+/* Hide long user IDs and show user-friendly names instead */
+[data-testid*="user"],
+[data-testid*="account"] {
+  /* Target any user-related elements */
+}
+
+/* Custom styling for user information display */
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 16px;
+}
+
+.user-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--mui-palette-text-primary);
+}
+
+.user-email {
+  font-size: 12px;
+  color: var(--mui-palette-text-secondary);
+}
+
+/* Override any long ID displays */
+.user-id,
+[data-testid*="id"] {
+  display: none !important;
+}
+
+/* Ensure proper spacing in account dialog */
+.account-dialog,
+[role="dialog"] {
+  min-width: 280px;
+}
+
+.account-dialog .MuiDialogContent-root,
+[role="dialog"] .MuiDialogContent-root {
+  padding: 16px;
+}
+
+/* Custom user avatar fallback */
+.user-avatar,
+[data-testid="user-avatar"] {
+  background-color: var(--mui-palette-primary-main);
+  color: var(--mui-palette-primary-contrastText);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Tooltip content styling */
+.user-tooltip,
+[data-testid*="tooltip"] {
+  max-width: 200px;
+  padding: 8px 12px;
+}
+
+.user-tooltip .user-name,
+[data-testid*="tooltip"] .user-name {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.user-tooltip .user-email,
+[data-testid*="tooltip"] .user-email {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+/* Target specific @toolpad/core elements */
+.toolpad-user-menu,
+.toolpad-account-menu,
+.toolpad-user-avatar {
+  /* Custom styling for toolpad components */
+}
+
+/* Ensure user-friendly text is displayed */
+.toolpad-user-menu *,
+.toolpad-account-menu * {
+  /* Override any long ID text */
+  font-size: 14px !important;
+  font-weight: 500 !important;
+}
+
+/* Profile editing button styles */
+[data-profile-edit-button] {
+  display: flex !important;
+  align-items: center !important;
+  padding: 8px 16px !important;
+  cursor: pointer !important;
+  color: inherit !important;
+  text-decoration: none !important;
+  border: none !important;
+  background: none !important;
+  width: 100% !important;
+  text-align: left !important;
+  font-size: 14px !important;
+  transition: background-color 0.2s !important;
+  font-family: inherit !important;
+  line-height: 1.5 !important;
+}
+
+[data-profile-edit-button]:hover {
+  background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+[data-profile-edit-button]:focus {
+  outline: 2px solid var(--mui-palette-primary-main) !important;
+  outline-offset: -2px !important;
+}
+
+[data-profile-edit-button] svg {
+  margin-right: 12px !important;
+  width: 20px !important;
+  height: 20px !important;
+  flex-shrink: 0 !important;
+}
+
+/* Ensure proper spacing in account menu */
+[role="menu"] [data-profile-edit-button] {
+  margin: 0 !important;
+  border-radius: 0 !important;
+}
+
+/* Add divider before profile button if needed */
+[data-profile-edit-button]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 16px;
+  right: 16px;
+  height: 1px;
+  background-color: var(--mui-palette-divider);
+  opacity: 0.5;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  [data-profile-edit-button]:hover {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+  }
+}
